@@ -1,0 +1,546 @@
+/* ----------------practice-1----------------------- */
+/* .hussain {
+    color: aqua;
+    background-color: black;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+} */
+
+
+
+/* 1:26:50     Task 2 */
+/* .placholder {
+    width: 200px;
+} */
+
+
+/* 1:30:50     Task 4 */
+/* .bg {
+    background-color: red;
+} */
+
+
+/* 1:31:39     Task 5 */
+/* .highlight {
+    color: red;
+} */
+
+/* ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+/* 2.Events and Event Handing */
+
+/* #hussain {
+    height: 300px;
+    width: 300px;
+    background-image: url(din.jpg);
+    background-size: cover;
+} */
+
+
+/* 🔶practice-project-1 */
+
+/* h2{
+    text-transform: capitalize;
+ } */
+
+
+/* 🔶practice-project-2 is the amzing
+body {
+    width: 100%;
+    height: 100%;
+    background-color: #E6EE09;
+    overflow: hidden;
+}
+
+#main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    user-select: none;
+    width: 100%;
+    height: 100%;
+    font-size: 62px;
+}
+
+h1{
+    position: absolute;
+    top: 180px;
+    color: #00897B;
+    font-weight: 00px;
+    
+} */
+/*🔶 practice-project-3 is the amzing*/
+
+/* body {
+    width: 100%;
+    height: 100%;
+    background-color: #C8D5B9;
+    overflow: hidden;
+}
+
+#Selected {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+
+}
+
+#main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    user-select: none;
+    font-size: 42px;
+}
+
+input {
+    display: none;
+}
+
+#btn {
+    padding: 12px 22px;
+    color: #C8D5B9;
+    height: 50px;
+    width: 200px;
+    border-radius: 15px;
+    background-color: rgb(41, 143, 114);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    position: absolute;
+    top: 150px;
+}
+
+#btn:hover {
+    background-color: rgb(17, 87, 67);
+} */
+
+
+/* 🔶 practice-project-4  */
+
+/* body {
+    overflow: hidden;
+
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#center {
+    display: flex;
+}
+
+input {
+    padding: 12px;
+    display: block;
+    font-size: 22px;
+}
+
+#main {
+    margin-top: 10px;
+    padding-left: 70px;
+    width: 100vw;
+    height: 100vh;
+    user-select: none;
+    font-size: 42px;
+}
+
+.card {
+    
+    margin-top: 30px;
+    width: 250px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    padding: 20px;
+    transition: 0.3s ease;
+    border: 1px solid #eee;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+} */
+
+/* Image style */
+/* .card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-top: 10px;
+    border: 4px solid transparent;
+    background: linear-gradient(135deg, #00b4d8, #0077b6);
+    padding: 3px;
+    object-fit: cover;
+} */
+
+/* Texts */
+/* .card h5 {
+    margin-top: 15px;
+    font-size: 22px;
+    color: #222;
+    text-transform: capitalize;
+}
+
+.card h6 {
+    color: #0077b6;
+    font-size: 14px;
+    margin-top: 5px;
+    font-weight: 200;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card p {
+    color: #555;
+    font-size: 14px;
+    margin-top: 10px;
+    line-height: 1.4;
+} */
+
+
+/* 🔶 practice-project-5  mouseover, mouseout, mouseremove*/
+/* body {
+    overflow: hidden;
+
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    padding-left: 12px;
+    height: 100%;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#container {
+    display: flex;
+    gap: 20px;
+
+
+}
+
+#mouse {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background-color: chartreuse;
+    box-shadow: 0px 16px 100px rgba(44, 43, 43, 0.3);
+}
+
+#mouses {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background-color: chartreuse;
+    box-shadow: 0px 16px 100px rgba(44, 43, 43, 0.3);
+}
+
+#mousess {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background-color: chartreuse;
+    box-shadow: 0px 16px 100px rgba(44, 43, 43, 0.3);
+} */
+
+
+/* 🔶 practice-project-6  mouseover, mouseout, mouseremove*/
+
+/* body{
+    overflow: hidden;
+}
+#child {
+
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    background-color: rgb(26, 133, 83);
+    border-radius: 50%;
+} */
+
+/* 🔶 practice-project-7  bubbling and capturing */
+
+/* h2 {
+    font-size: 30px;
+    font-weight: 800;
+}
+
+ul {
+    list-style: none;
+    padding: 10px;
+
+}
+
+li {
+    user-select: none;
+    font-size: larger;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.done {
+    text-decoration: line-through;
+} */
+
+/*🔶 practice project and event */
+/* 🔹 Body styling */
+/* body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+} */
+
+/* 🔹 Glassmorphism Container */
+/* .container {
+    backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 40px;
+    width: 380px;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 1s ease-in-out;
+} */
+
+/* 🔹 Input */
+/* input {
+    width: 90%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    transition: all 0.3s ease;
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+input:focus {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.03);
+} */
+
+/* 🔹 Headings */
+/* h1 {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 10px 0;
+    color: #eaeaea;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+span {
+    font-weight: 700;
+    display: inline-block;
+    min-width: 30px;
+} */
+
+/* 🔹 Colors */
+/* .lower {
+    color: #2ed573;
+}
+
+.upper {
+    color: #1e90ff;
+}
+
+.number {
+    color: #ffa502;
+}
+
+.symbol {
+    color: #ff4757;
+} */
+
+/* 🔹 Animation */
+/* @keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+} */
+
+/* 🔹 Glow hover effect */
+/* .container:hover {
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.3);
+    transition: 0.3s ease;
+} */
+
+/* ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+/* 🔶  Form checked to form */
+/* #hide {
+    display: none;
+}
+small{
+    font-size: 14px;
+} */
+
+/* 🔶 practice -1 */
+/* * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  } */
+
+/* ===== CARD ===== */
+/* .container {
+    background: #fff;
+    padding: 40px 50px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    width: 350px;
+    text-align: center;
+  }
+
+  h2 {
+    margin-bottom: 25px;
+    color: #333;
+  } */
+
+/* ===== INPUT FIELDS ===== */
+/* .input-group {
+    margin-bottom: 20px;
+    text-align: left;
+  }
+
+  label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #333;
+  }
+
+  input {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+  }
+
+  input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102,126,234,0.4);
+  }
+
+  /* ===== BUTTON ===== */
+/* button {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+    width: 100%;
+  }
+
+  button:hover {
+    background: #5a6fe0;
+    box-shadow: 0 5px 15px rgba(102,126,234,0.4);
+  } */
+
+/* ===== ERROR / SUCCESS MESSAGES ===== */
+/* .message {
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .error {
+    color: #e74c3c;
+  }
+
+  .success {
+    color: #2ecc71;
+  }  */
+/* 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0SFrubJ_QHp8uLoDGi04i1OPzdzCvZkGaWA&s);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#container {
+
+    height: 50vh;
+    width: 50vw;
+    border: solid 2px black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: auto auto;
+    border-radius: 5px;
+    margin-top: 50px;
+    padding-top: 40px;
+}
+
+ul {
+    gap: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+li {
+    padding-left: 30px;
+    border: solid 2px black;
+    list-style: none;
+    border-radius: 20px;
+    width: 200px;
+
+} */
